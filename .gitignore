@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Vite
+node_modules/
+ui/dist/
+ui/.vite/
+*.tsbuildinfo
+
+# Local runtime
+.env
+.env.local
+# Keep .env.sample tracked (template, no secrets)
+!.env.sample
+data/*.db
+data/*.db-wal
+data/*.db-shm
+logs/*.log
+.tmp/
+
+# Editor
+.DS_Store
+.idea/
+.vscode/
+
+# Backups
+*.bak.*
+
+# Harness internals (these directories are created by the dev harness, not source)
+.claude/artifacts/
+.claude/logs/
+.claude/settings.local.json
+docs/plans/
+# Any nested .claude/{logs,artifacts}/ accidentally written into a subdirectory
+**/.claude/logs/
+**/.claude/artifacts/
+scripts/.claude/
+ui/.claude/
+.claude/skills/*/scripts/.claude/
+
+# Playwright runtime
+ui/test-results/
+ui/playwright-report/
+ui/blob-report/
+
+# Throwaway unit-test scripts kept locally for regression checks
+.claude/skills/mission-control/scripts/_test_*.py

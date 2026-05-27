@@ -1,0 +1,4 @@
+# Telegram allow-list. Populated by `cc setup telegram`.
+# Only chat IDs listed here can talk to the bot.
+allowed_user_ids: []
+allowed_chat_ids: []

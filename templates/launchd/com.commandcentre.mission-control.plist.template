@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.commandcenter.mission-control</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>{{PYTHON}}</string>
+        <string>{{INSTALL_DIR}}/.claude/skills/mission-control/scripts/heartbeat.py</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>{{INSTALL_DIR}}</string>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>CC_INSTALL_DIR</key>
+        <string>{{INSTALL_DIR}}</string>
+        <key>CC_PROJECT_ROOT</key>
+        <string>{{PROJECT_ROOT}}</string>
+        <key>PORT</key>
+        <string>{{PORT}}</string>
+        <key>DASHBOARD_URL</key>
+        <string>http://127.0.0.1:{{PORT}}</string>
+        <key>MISSION_CONTROL_DEFAULT_MODEL</key>
+        <string>{{DEFAULT_MODEL}}</string>
+        <key>HEARTBEAT_INTERVAL_SECONDS</key>
+        <string>120</string>
+        <key>PATH</key>
+        <string>/usr/local/bin:/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin:{{HOME}}/.local/bin</string>
+    </dict>
+
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+    <key>ThrottleInterval</key>
+    <integer>30</integer>
+
+    <key>StandardOutPath</key>
+    <string>{{INSTALL_DIR}}/logs/mission-control.out.log</string>
+    <key>StandardErrorPath</key>
+    <string>{{INSTALL_DIR}}/logs/mission-control.err.log</string>
+</dict>
+</plist>
